@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#dce1df" />
+    <title>Fling — quiet a notification</title>
+    <link rel="stylesheet" href="./styles.css" />
+    <script src="./main.js" defer></script>
+  </head>
+  <body>
+    <main class="stage">
+      <div class="intro">
+        <span class="eyebrow">INTERACTION STUDY / 01</span>
+        <h1>Fling<span class="period">.</span></h1>
+        <p>Hold to gather the noise. Flick up to let it go.</p>
+      </div>
+
+      <div class="phone-shell">
+        <div class="phone" id="phone" aria-label="Interactive iPhone notification prototype">
+          <div class="wallpaper" aria-hidden="true">
+            <div class="stone stone-back"></div>
+            <div class="stone stone-bottom"></div>
+            <div class="stone stone-front"></div>
+            <div class="grain"></div>
+          </div>
+          <div class="screen-shade" aria-hidden="true"></div>
+          <div class="island" aria-hidden="true"></div>
+          <div class="status-bar" aria-hidden="true"><span>9:41</span><span class="status-icons"><svg viewBox="0 0 42 18" fill="none"><path d="M1 13h3v4H1zm5-3h3v7H6zm5-3h3v10h-3zm5-4h3v14h-3z" fill="currentColor"/><path d="M24 6a13 13 0 0 1 15 0M27 9a9 9 0 0 1 9 0M30 12a4 4 0 0 1 3 0" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span class="battery"></span></span></div>
+
+          <div class="clock" aria-hidden="true"><span class="date">Thursday, December 3</span><span class="time">9:41</span></div>
+
+          <div class="notification-space">
+            <div class="notification" id="notification" role="button" tabindex="0" aria-describedby="gesture-help" aria-label="Notification from Mia. Press and hold, then flick upward to mute. Press Enter to simulate the gesture.">
+              <div class="liquid-field" aria-hidden="true">
+                <div class="liquid liquid-a"></div><div class="liquid liquid-b"></div><div class="liquid liquid-c"></div><div class="liquid liquid-d"></div><div class="liquid liquid-e"></div>
+              </div>
+              <div class="notification-content">
+                <div class="notification-top"><span class="app-icon">✳</span><span class="app-name">MESSAGES</span><span class="ago">now</span></div>
+                <strong>Mia Chen</strong>
+                <span>Are we still on for tonight?</span>
+              </div>
+              <div class="charge-indicator" aria-hidden="true"><span></span></div>
+            </div>
+            <div class="feedback" id="feedback" aria-live="polite"></div>
+          </div>
+
+          <div class="lock-footer" aria-hidden="true"><span class="footer-icon">◉</span><span class="footer-icon">◎</span></div>
+          <div class="home-indicator" aria-hidden="true"></div>
+        </div>
+      </div>
+
+      <div class="instructions" id="gesture-help"><span class="step">01 <b>Press & hold</b></span><span class="separator">→</span><span class="step">02 <b>Flick up</b></span><button id="reset" type="button">Reset ↗</button></div>
+    </main>
+  </body>
+</html>
