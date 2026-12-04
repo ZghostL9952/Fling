@@ -10,6 +10,6 @@ Hold the notification until the liquid glass gathers, then flick upward. Press E
 
 ## Background image
 
-Place the supplied iPhone mockup background at `assets/iphone-background.png`. The prototype detects it automatically. Until then, a CSS approximation is shown. The wallpaper image is not currently in this checkout.
+The supplied iPhone mockup background is included at `assets/iphone-background.png`. The CSS approximation is used only if that file cannot load.
 
 This is a self-contained static prototype with no package installation or build step.
